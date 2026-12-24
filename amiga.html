@@ -6,19 +6,19 @@
 <title>Feliz Navidad, amiga 🌸</title>
 <meta property="og:title" content="Feliz Navidad, amiga 🌸">
 <meta property="og:description" content="Una cartita para vos">
-<meta property="og:image" content="https://julibusico-design.github.io/feliz-navidad/og-amiga.jpg">
+<meta property="og:image" content="https://julibusico-design.github.io/feliz-navidad/og-amiga2.jpg">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FFF2F6;--ink:#5A2E45;--pink:#E7779F;--pink2:#F7C6D7;--rose:#FBE3EC;--gold:#C9A253}
+:root{--bg:#FFF2F6;--ink:#5A2E45;--pink:#E58A68;--pink2:#F7C6D7;--rose:#FBE3EC;--gold:#C9A253}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:radial-gradient(circle at 20% 0%,#FFE4EE,transparent 55%),radial-gradient(circle at 90% 30%,#FCE9F1,transparent 50%),var(--bg);color:var(--ink);font-family:Nunito,sans-serif;line-height:1.65;overflow-x:hidden;min-height:100vh}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:50}
 .wrap{max-width:560px;margin:0 auto;padding:28px 18px 60px;position:relative;z-index:2}
 .hero{text-align:center;padding-top:10px}
 .kicker{letter-spacing:.25em;text-transform:uppercase;font-size:12px;color:var(--pink);font-weight:700}
-h1{font-family:'Dancing Script',cursive;font-weight:700;font-size:56px;line-height:1.05;color:var(--pink);margin:8px 0 6px;text-shadow:0 2px 0 #fff}
+h1{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-style:italic;font-size:44px;line-height:1.15;color:#D9785B;margin:14px 0 8px}
 .sub{font-family:Nunito,sans-serif;font-size:18px;max-width:440px;margin:0 auto}
 .frame{margin:24px auto 8px;max-width:360px;padding:12px;background:#fff;border-radius:24px;box-shadow:0 14px 40px rgba(231,119,159,.25);position:relative}
 .frame img{display:block;width:100%;border-radius:16px}
@@ -31,7 +31,7 @@ h1{font-family:'Dancing Script',cursive;font-weight:700;font-size:56px;line-heig
 #letter.on{display:block;animation:up .8s ease both}
 @keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
 .card{background:#fff;border-radius:26px;padding:26px 22px;margin:22px 0;box-shadow:0 10px 0 var(--rose),0 18px 36px rgba(231,119,159,.14);position:relative}
-.card h2{font-family:'Dancing Script',cursive;font-weight:700;color:var(--pink);font-size:36px;line-height:1.1;margin-bottom:10px;text-align:center}
+.card h2{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-style:italic;color:#D9785B;font-size:28px;line-height:1.1;margin-bottom:10px;text-align:center}
 .card p{font-family:Nunito,sans-serif;font-size:17px;margin:10px 0}
 .lab{display:block;text-align:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:4px}
 .thanks p{padding-left:30px;position:relative}
@@ -40,11 +40,15 @@ h1{font-family:'Dancing Script',cursive;font-weight:700;font-size:56px;line-heig
 .song .pl{flex:none;width:52px;height:52px;border-radius:50%;background:var(--pink);display:grid;place-items:center;color:#fff;font-size:22px;box-shadow:0 6px 16px rgba(231,119,159,.4);animation:pulse 2s infinite}
 @keyframes pulse{50%{transform:scale(1.08)}}
 .song b{display:block;font-size:16px}.song span{font-size:14px;opacity:.75}
+.lirio svg{width:260px!important}
+.bouquet{margin:22px auto 6px;max-width:400px;border-radius:26px;box-shadow:0 14px 40px rgba(231,119,159,.25);overflow:hidden}.bouquet svg{display:block;width:100%;height:auto}
+.card::before,.card::after{content:'';position:absolute;width:46px;height:62px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 160'%3E%3Cpath d='M60 160V72' stroke='%237FA36B' stroke-width='4' fill='none'/%3E%3Cg fill='%23fff' stroke='%23F2B9CC' stroke-width='2.5'%3E%3Cpath d='M60 72C48 60 30 58 18 64c10 4 22 10 42 8z'/%3E%3Cpath d='M60 72c12-12 30-14 42-8-10 4-22 10-42 8z'/%3E%3Cpath d='M60 72C46 66 36 50 34 36c10 8 20 20 26 36z'/%3E%3Cpath d='M60 72c14-6 24-22 26-36-10 8-20 20-26 36z'/%3E%3Cpath d='M60 72C52 54 54 32 60 18c6 14 8 36 0 54z'/%3E%3C/g%3E%3C/svg%3E") no-repeat center/contain}
+.card::before{top:-22px;left:-10px;transform:rotate(-20deg)}.card::after{bottom:-14px;right:-8px;transform:rotate(25deg)}
 .lirio{text-align:center;margin:30px 0 8px}
 .lirio svg{width:120px;height:auto}
-.final{font-family:'Dancing Script',cursive;font-weight:700;font-size:34px;color:var(--pink);text-align:center;line-height:1.2}
+.final{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-style:italic;font-size:28px;color:#D9785B;text-align:center;line-height:1.2}
 .sign{text-align:center;font-family:Nunito,sans-serif;font-size:18px;margin-top:14px}
-.sign .name{font-family:'Dancing Script',cursive;font-weight:700;font-size:38px;color:var(--pink);display:block}
+.sign .name{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-style:italic;font-size:32px;color:#D9785B;display:block}
 .heart{display:block;margin:18px auto 0;border:0;background:none;font-size:46px;cursor:pointer;animation:pulse 1.6s infinite}
 .hmsg{text-align:center;font-family:Nunito,sans-serif;font-style:italic;font-size:17px;min-height:30px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
@@ -52,25 +56,32 @@ h1{font-family:'Dancing Script',cursive;font-weight:700;font-size:56px;line-heig
 </head>
 <body>
 <canvas id="fx"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="lily"><path d="M60 160V72" stroke="#7FA36B" stroke-width="3.5" fill="none"/><path d="M60 125c-14-6-24-18-26-30 12 4 22 14 26 30zM60 108c14-6 22-16 24-28-12 4-20 12-24 28z" fill="#9CC48A"/><g fill="#fff" stroke="#F2B9CC" stroke-width="1.8"><path d="M60 72C48 60 30 58 18 64c10 4 22 10 42 8z"/><path d="M60 72c12-12 30-14 42-8-10 4-22 10-42 8z"/><path d="M60 72C46 66 36 50 34 36c10 8 20 20 26 36z"/><path d="M60 72c14-6 24-22 26-36-10 8-20 20-26 36z"/><path d="M60 72C52 54 54 32 60 18c6 14 8 36 0 54z"/></g><path d="M60 70V46M56 70l-6-20M64 70l6-20" stroke="#F2B9CC" stroke-width="1.2"/><g fill="#E7B93F"><circle cx="50" cy="48" r="2.6"/><circle cx="60" cy="44" r="2.6"/><circle cx="70" cy="48" r="2.6"/></g></g>
+</defs></svg>
 <div class="wrap">
   <header class="hero">
     <div class="kicker">✨ Navidad 2026 ✨</div>
     <h1>Feliz Navidad,<br>amiga</h1>
-    <p class="sub">Te quiero mucho. Gracias por acompañar mi 2026 y por mirarme con ternura.</p>
-    <div class="frame">
-      <span class="fl" style="top:-18px;left:-14px">🌸</span>
-      <span class="fl" style="bottom:-16px;right:-12px">🌷</span>
-      <img src="sagrada.jpg" alt="La Sagrada Familia: María, el Niño Jesús con una cruz y San José con un ramo de lirios">
+    <p class="sub" style="color:#5A4650">Te quiero mucho. Gracias por acompañar mi 2026 y por mirarme con ternura.</p>
+    <div class="bouquet" aria-label="Ramo de lirios blancos" role="img">
+      <svg viewBox="0 0 400 300"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCE1EA"/><stop offset="1" stop-color="#F7C6D7"/></linearGradient></defs>
+      <rect width="400" height="300" rx="26" fill="url(#bg)"/>
+      <use href="#lily" transform="translate(10 95) rotate(-24) scale(1.3)"/>
+      <use href="#lily" transform="translate(240 70) rotate(22) scale(1.3)"/>
+      <use href="#lily" transform="translate(70 30) rotate(-9) scale(1.5)"/>
+      <use href="#lily" transform="translate(170 25) rotate(10) scale(1.5)"/>
+      <use href="#lily" transform="translate(118 -10) scale(1.7)"/>
+      <g fill="#fff" opacity=".7"><circle cx="40" cy="40" r="3"/><circle cx="360" cy="60" r="2.5"/><circle cx="330" cy="250" r="3"/><circle cx="70" cy="260" r="2"/></g></svg>
     </div>
-    <p class="cap">La Sagrada Familia</p>
   </header>
 
   <main id="letter" class="on">
     <section class="card">
       <span class="lab">Para vos</span>
       <h2>Querida amiga</h2>
-      <p>Deseo que lo más profundo de tu corazón se haga realidad en este día tan lindo.</p>
-      <p>Que Jesús te siga encontrando, y que tengas siempre el corazón abierto para recibirlo.</p>
+      <p>Deseo que lo más profundo de tu corazón se haga realidad.</p>
+      <p>Que Jesús te siga encontrando y que sigas siempre con el corazón abierto para recibirlo.</p>
       <p>Acá voy a estar para lo que necesites.</p>
     </section>
 
@@ -92,11 +103,12 @@ h1{font-family:'Dancing Script',cursive;font-weight:700;font-size:56px;line-heig
     </section>
 
     <div class="lirio" aria-hidden="true">
-      <svg viewBox="0 0 120 160"><path d="M60 158V70" stroke="#7FA36B" stroke-width="4" fill="none"/><path d="M60 120c-14-6-24-18-26-30 12 4 22 14 26 30zM60 105c14-6 22-16 24-28-12 4-20 12-24 28z" fill="#9CC48A"/><g fill="#fff" stroke="#F2B9CC" stroke-width="2"><path d="M60 72C48 60 30 58 18 64c10 4 22 10 42 8z"/><path d="M60 72c12-12 30-14 42-8-10 4-22 10-42 8z"/><path d="M60 72C52 54 54 32 60 18c6 14 8 36 0 54z"/><path d="M60 72C46 66 36 50 34 36c10 8 20 20 26 36z"/><path d="M60 72c14-6 24-22 26-36-10 8-20 20-26 36z"/></g><g fill="#E7B93F"><circle cx="54" cy="44" r="3"/><circle cx="60" cy="40" r="3"/><circle cx="66" cy="44" r="3"/></g></svg>
+      <svg viewBox="0 0 360 170"><use href="#lily" transform="translate(30 20) rotate(-18)"/><use href="#lily" transform="translate(120 0)"/><use href="#lily" transform="translate(210 20) rotate(18)"/></svg>
+      <svg viewBox="0 0 120 160" style="display:none"><path d="M60 158V70" stroke="#7FA36B" stroke-width="4" fill="none"/><path d="M60 120c-14-6-24-18-26-30 12 4 22 14 26 30zM60 105c14-6 22-16 24-28-12 4-20 12-24 28z" fill="#9CC48A"/><g fill="#fff" stroke="#F2B9CC" stroke-width="2"><path d="M60 72C48 60 30 58 18 64c10 4 22 10 42 8z"/><path d="M60 72c12-12 30-14 42-8-10 4-22 10-42 8z"/><path d="M60 72C52 54 54 32 60 18c6 14 8 36 0 54z"/><path d="M60 72C46 66 36 50 34 36c10 8 20 20 26 36z"/><path d="M60 72c14-6 24-22 26-36-10 8-20 20-26 36z"/></g><g fill="#E7B93F"><circle cx="54" cy="44" r="3"/><circle cx="60" cy="40" r="3"/><circle cx="66" cy="44" r="3"/></g></svg>
     </div>
     <p class="final">Que la vida te encuentre siempre llena de lirios.</p>
 
-    <button class="heart" id="heart" type="button" aria-label="Tocá el corazón">💗</button>
+    <button class="heart" id="heart" type="button" aria-label="Tocá el corazón">🤍</button>
     <p class="hmsg" id="hmsg" aria-live="polite"></p>
 
     <p class="sign">Te quiero mucho,<span class="name">Juli 🌸</span></p>
@@ -107,11 +119,11 @@ const R=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const cv=document.getElementById('fx'),cx=cv.getContext('2d');let W,H,P=[];
 const size=()=>{W=cv.width=innerWidth*devicePixelRatio;H=cv.height=innerHeight*devicePixelRatio};size();addEventListener('resize',size);
 const COL=['#F7A8C4','#E7779F','#FFD6E4','#F2D88A','#FFFFFF','#D9B3F0'];
-const add=(n,burst)=>{for(let i=0;i<n;i++)P.push({x:burst?W/2:Math.random()*W,y:burst?H*.45:-20,vx:burst?(Math.random()-.5)*14*devicePixelRatio:(Math.random()-.5)*.6,vy:burst?(-Math.random()*12-4)*devicePixelRatio:(Math.random()*1+.6)*devicePixelRatio,r:(Math.random()*5+3)*devicePixelRatio,c:COL[i%COL.length],a:Math.random()*6,s:Math.random()<.35?'p':'r',life:burst?160:9999})};
-const petal=(p)=>{cx.beginPath();cx.ellipse(0,0,p.r*1.2,p.r*.7,0,0,7);cx.fill()};
+const add=(n,burst)=>{for(let i=0;i<n;i++)P.push({x:burst?W/2:Math.random()*W,y:burst?H*.45:-20,vx:burst?(Math.random()-.5)*14*devicePixelRatio:(Math.random()-.5)*.6,vy:burst?(-Math.random()*12-4)*devicePixelRatio:(Math.random()*1+.6)*devicePixelRatio,r:(Math.random()*5+3)*devicePixelRatio,c:COL[i%COL.length],a:Math.random()*6,s:Math.random()<.55?'p':'r',life:burst?160:9999})};
+const petal=(p)=>{cx.fillStyle='#fff';cx.strokeStyle='#F2B9CC';cx.lineWidth=devicePixelRatio;for(let k=0;k<5;k++){cx.save();cx.rotate(k*1.2566);cx.beginPath();cx.ellipse(0,-p.r*1.1,p.r*.45,p.r*1.1,0,0,7);cx.fill();cx.stroke();cx.restore()}cx.fillStyle='#E7B93F';cx.beginPath();cx.arc(0,0,p.r*.25,0,7);cx.fill()};
 function loop(){cx.clearRect(0,0,W,H);P=P.filter(p=>p.y<H+30&&p.life-->0);P.forEach(p=>{p.vy+=p.life<9999?.25*devicePixelRatio:0;p.x+=p.vx+Math.sin(p.a)*.5;p.y+=p.vy;p.a+=.04;cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.fillStyle=p.c;p.s==='p'?petal(p):cx.fillRect(-p.r/2,-p.r/2,p.r,p.r*1.6);cx.restore()});if(!R&&P.length<70&&Math.random()<.3)add(1);requestAnimationFrame(loop)}
 if(!R){add(30);loop()}
-if(!R)setTimeout(()=>add(160,true),400);
+if(!R)setTimeout(()=>add(90,true),400);
 const M=['Rezo por vos 🙏','Te quiero mucho 💗','Que San José te cuide siempre 🌸','Gracias por tu amistad ✨','Siempre juntas en María 🌷'];let hi=0;
 document.getElementById('heart').addEventListener('click',()=>{document.getElementById('hmsg').textContent=M[hi++%M.length];if(!R)add(60,true)});
 </script>
