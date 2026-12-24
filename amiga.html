@@ -36,6 +36,7 @@ h1{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-style:itali
 .lab{display:block;text-align:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:4px}
 .thanks p{padding-left:30px;position:relative}
 .thanks p::before{content:'🌸';position:absolute;left:0;top:2px;font-size:18px}
+.yt{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;margin-top:8px;box-shadow:0 8px 20px rgba(229,138,104,.2)}.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .song{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;background:var(--rose);border-radius:20px;padding:14px 16px;margin-top:8px}
 .song .pl{flex:none;width:52px;height:52px;border-radius:50%;background:var(--pink);display:grid;place-items:center;color:#fff;font-size:22px;box-shadow:0 6px 16px rgba(231,119,159,.4);animation:pulse 2s infinite}
 @keyframes pulse{50%{transform:scale(1.08)}}
@@ -87,11 +88,8 @@ h1{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-style:itali
 
     <section class="card">
       <span class="lab">Una canción para vos</span>
-      <h2>Escuchala</h2>
-      <a class="song" href="https://www.youtube.com/watch?v=NeYe5aPNoZw" target="_blank" rel="noopener">
-        <div class="pl">▶</div>
-        <div><b>Tu canción</b><span>Tocá para escucharla en YouTube</span></div>
-      </a>
+      <h2>Para escuchar</h2>
+      <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/NeYe5aPNoZw?rel=0&playsinline=1" title="Canción" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
     </section>
 
     <section class="card thanks">
